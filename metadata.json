@@ -1,0 +1,6 @@
+{
+  "name": "Arrow Maze Puzzle & AI Editor",
+  "description": "A creative puzzle game where you follow arrow paths. Create your own levels manually or generate them using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
